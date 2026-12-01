@@ -25,7 +25,7 @@ Light or dark mode, wallpaper and the theme of your dev tools (Ghostty, cmux, Re
 You probably have a terminal theme, an editor theme, a wallpaper and a system mode that only match on a good day. Choosy keeps them in a **theme** and switches all of them at once, from the menu bar, from its window or from the terminal.
 
 - **Finds what you use.** Choosy looks at what is installed and only touches those apps.
-- **Eight base themes that work everywhere.** Gruvbox, Catppuccin, Rosé Pine and the Choosy pair, in light and dark. If an app is missing one, Choosy asks first, then installs the official theme files (pinned and checksum-verified) or the editor extension. After that it works offline, and **Installed by Choosy** removes it all in one click.
+- **Eight base themes that work everywhere.** Gruvbox, Catppuccin, Rosé Pine and the Choosy pair, in light and dark. If an app is missing one, Choosy asks first, then installs the official theme files (pinned and checksum-verified) or the editor extension. After that it works offline, and **Installed by Choosy** removes it all in one click. Each one is editable: change its wallpaper, colors or per-app themes, and **Restore original** brings it back.
 - **A painted wallpaper for each theme,** generated on your Mac in the theme's colors, set on every display and every Space.
 - **Uses the themes your apps already have.** Say "Catppuccin Mocha" and each app gets its own Catppuccin Mocha. If an app doesn't have it, bring your own 16-color palette and Choosy generates the theme for Ghostty, Rex, Zed, btop, starship, lsd and fish.
 - **Tiny and fast.** Native Swift and AppKit, a ~720 KB binary and about 28 MB of memory: the heavy work (downloads, painting wallpapers, reading app catalogs) runs in a short-lived process that gives all its memory back when it ends. A theme switch takes a couple of milliseconds; a theme file is under 1 KB.
@@ -74,7 +74,7 @@ The first time you open Choosy it saves your current setup as **Theme personaliz
 
 <img src="assets/editor.png" width="420" align="right" alt="The theme editor: name, mode, family, wallpaper, palette and a theme per app">
 
-- **Window:** click a preview to apply that theme. **Details** shows what each app will get, **Edit** opens the editor and **Create new** starts from a family name or a blank palette. Below your themes are the **base themes**: pick one and Choosy offers to install whatever an app is missing.
+- **Window:** click a preview to apply that theme. **Details** shows what each app will get, **Edit** opens the editor and **Create new** starts from a family name or a blank palette. Below your themes are the **base themes**: pick one and Choosy offers to install whatever an app is missing. Their **Edit** works the same, with **Restore original** in the editor; saving the theme you're using applies it again.
 - **Menu bar:** your themes, one click away.
 - **Terminal:** `choosy list`, `choosy apply <theme>`, `choosy preview <theme>`, `choosy restore`. The installer prints how to add the `choosy` command.
 
