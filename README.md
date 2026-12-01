@@ -5,7 +5,7 @@
 # Choosy
 
 **One click, and your whole Mac changes its look.**<br>
-Light or dark mode, wallpaper and the theme of your dev tools (Ghostty, cmux, Zed, Cursor, VS Code, Claude Code, btop, starship), switched together.
+Light or dark mode, wallpaper and the theme of your dev tools (Ghostty, cmux, Rex, Zed, Cursor, VS Code, Claude Code, opencode, btop, starship, lsd, fish), switched together.
 
 [![Download for macOS](https://img.shields.io/badge/Download-Choosy.dmg-f78e7a?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Andss-ye/choosy-releases/releases/latest/download/Choosy.dmg)
 
@@ -27,7 +27,7 @@ You probably have a terminal theme, an editor theme, a wallpaper and a system mo
 - **Finds what you use.** Choosy looks at what is installed and only touches those apps.
 - **Eight base themes that work everywhere.** Gruvbox, Catppuccin, Rosé Pine and the Choosy pair, in light and dark. If an app is missing one, Choosy asks first, then installs the official theme files (pinned and checksum-verified) or the editor extension. After that it works offline, and **Installed by Choosy** removes it all in one click.
 - **A painted wallpaper for each theme,** generated on your Mac in the theme's colors, set on every display and every Space.
-- **Uses the themes your apps already have.** Say "Catppuccin Mocha" and each app gets its own Catppuccin Mocha. If an app doesn't have it, bring your own 16-color palette and Choosy generates the theme for Ghostty, Zed, btop and starship.
+- **Uses the themes your apps already have.** Say "Catppuccin Mocha" and each app gets its own Catppuccin Mocha. If an app doesn't have it, bring your own 16-color palette and Choosy generates the theme for Ghostty, Rex, Zed, btop, starship, lsd and fish.
 - **Tiny and fast.** Native Swift and AppKit, a ~720 KB binary and about 28 MB of memory: the heavy work (downloads, painting wallpapers, reading app catalogs) runs in a short-lived process that gives all its memory back when it ends. A theme switch takes a couple of milliseconds; a theme file is under 1 KB.
 - **Careful with your config.** It changes only the theme line or key, keeps your comments and symlinks, makes a backup first, and **Restore originals** puts every value back without touching your own edits.
 
@@ -39,11 +39,15 @@ You probably have a terminal theme, an editor theme, a wallpaper and a system mo
 | Wallpaper | Any image, including dynamic `.heic`, on every display and every Space |
 | [Ghostty](https://ghostty.org) | The light and dark slots of `theme`, or a generated theme; reloaded live on 1.4+ |
 | [cmux](https://cmux.com) | The same Ghostty theme, reloaded live |
+| Rex | The light or dark theme slot, following the system appearance; changes live while Rex is open |
 | [Zed](https://zed.dev) | The light or dark slot of `"theme"`, or a generated theme |
 | [Cursor](https://cursor.com) and [VS Code](https://code.visualstudio.com) | `workbench.preferredLight/DarkColorTheme` |
 | [Claude Code](https://claude.com/claude-code) | `theme`, or the ANSI variant that follows your terminal colors |
+| [opencode](https://opencode.ai) | `theme.name`, or `system` to follow your terminal colors |
 | [btop](https://github.com/aristocratos/btop) | `color_theme`, reloaded live |
 | [starship](https://starship.rs) | A `choosy` palette for its named colors |
+| [lsd](https://github.com/lsd-rs/lsd) | `ls` colors from the palette, key by key in `colors.yaml` |
+| [fish](https://fishshell.com) | `fish_config theme choose`, with a theme generated from the palette |
 
 Missing your tool? [Ask for it](https://github.com/Andss-ye/choosy-releases/issues/new?template=feature.yml).
 
@@ -74,7 +78,7 @@ The first time you open Choosy it saves your current setup as **Theme personaliz
 - **Menu bar:** your themes, one click away.
 - **Terminal:** `choosy list`, `choosy apply <theme>`, `choosy preview <theme>`, `choosy restore`. The installer prints how to add the `choosy` command.
 
-Ghostty 1.4+ and cmux reload on their own (older Ghostty: press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>,</kbd>). Claude Code picks up the new theme in its next session. A theme that sets nothing for an app puts that app back on your own setting.
+Ghostty 1.4+, cmux and an open Rex change on their own (older Ghostty: press <kbd>⌘</kbd><kbd>⇧</kbd><kbd>,</kbd>), and lsd on the next `ls`. Claude Code and opencode pick up the new theme next time they start, fish in new shells. A theme that sets nothing for an app puts that app back on your own setting.
 
 <br clear="right">
 
